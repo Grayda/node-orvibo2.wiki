@@ -1,0 +1,10 @@
+This will be a sort of scratch-pad of information I've gathered about the newer Orvibo products. The information could be right, wrong, or somewhere in between, and may not make any sense to anyone but me, but it'll slowly organise itself.
+
+* Newer Orvibo products (I'll call them v2, though it's looking like it's actually v3, with the Kepler being v2) use a different format to the legacy (v1) products.
+* There are two kinds of protocols used by v2 -- PK and DK. PK has encrypted JSON payload, not sure about DK, but might just be a "legacy-ish" protocol (like v1, where the info is raw in the packet and you need to parse it yourself), as there's no string padding or anything to suggest it's encrypted JSON again. DK packets are usually longer than PK.
+* Unless explicitly mentioned, everything here will refer to PK
+* The decryption key is 16 byes and obtainable from the Kepler APK. Encryption type is AES/ECB/PKCS5Padding (for all you Java folks out there). In the HomeMate app, there's a bunch of certificates. Not sure what they're used for at this stage, but **the app seems to be VERY server-dependent** at first glance, which doesn't bode well for us. 
+* Most of the info in this page comes from the Kepler APK. The HomeMate app is mostly a bunch of .SO files (so, C or C++) and I don't know how to decompile and work with those, without learning assembly, which I'm not that keen to do.
+* I can create and decode packets, but no devices respond when I send these packets out. It's almost as if they're listening for instructions from an external server
+  * If this is correct, then that could possibly mean a server emulator and DNS redirection or finding a way to trick the devices into listening to us
+* Y U DO THIS ORVIBO?
