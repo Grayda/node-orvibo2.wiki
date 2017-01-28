@@ -8,3 +8,4 @@ This will be a sort of scratch-pad of information I've gathered about the newer 
 * I can create and decode packets, but no devices respond when I send these packets out. It's almost as if they're listening for instructions from an external server
   * If this is correct, then that could possibly mean a server emulator and DNS redirection or finding a way to trick the devices into listening to us
 * Y U DO THIS ORVIBO?
+* Packets are checksummed. This is a crc32 of the encrypted JSON and comes just after the magic word, packet size and protocol identifier ("pk" or "dk")
