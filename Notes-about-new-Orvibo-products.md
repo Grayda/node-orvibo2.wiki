@@ -5,6 +5,7 @@ This will be a sort of scratch-pad of information I've gathered about the newer 
 * Unless explicitly mentioned, everything here will refer to PK
 * The decryption key is 16 byes and obtainable from the Kepler APK. Encryption type is AES/ECB/PKCS5Padding (for all you Java folks out there). In the HomeMate app, there's a bunch of certificates. Not sure what they're used for at this stage, but **the app seems to be VERY server-dependent** at first glance, which doesn't bode well for us. 
 * **Confirmation: Devices only respond to commands from the server -- you cannot use these devices (the SmartCube, Coco and B25, at least) if you have no internet. There might be a way to set the server on the device, but it may be hard-coded. Investigation continues**
+  * I've just purchased a monitor-mode compatible WiFi adapter to capture packets going between the B25 and the server. This should also let me get packets between my phone and the server / device. 
 * Most of the info in this page comes from the Kepler APK. The HomeMate app is mostly a bunch of .SO files (so, C or C++) and I don't know how to decompile and work with those, without learning assembly, which I'm not that keen to do.
 * I can create and decode packets, but no devices respond when I send these packets out. It's almost as if they're listening for instructions from an external server
   * If this is correct, then that could possibly mean a server emulator and DNS redirection or finding a way to trick the devices into listening to us
