@@ -11,3 +11,4 @@ This will be a sort of scratch-pad of information I've gathered about the newer 
   * If this is correct, then that could possibly mean a server emulator and DNS redirection or finding a way to trick the devices into listening to us
 * Y U DO THIS ORVIBO?
 * Packets are checksummed. This is a crc32 of the encrypted JSON and comes just after the magic word, packet size and protocol identifier ("pk" or "dk")
+* B25 only has one port open (I think) in AP mode: 8295
